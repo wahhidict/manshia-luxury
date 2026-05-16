@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم المنشية | التجربة الدمشقية الفاخرة</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap RTL -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <!-- Our Custom Luxury Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg fixed-top luxury-nav">
+    <div class="container">
+        <a class="navbar-brand" href="#home">
+            <span class="brand-text">مطعم المنشية</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+                <li class="nav-item"><a class="nav-link" href="#menu">قائمة الطعام</a></li>
+                <li class="nav-item"><a class="nav-link" href="#reservation">احجز طاولتك</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">قصتنا</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section with Parallax effect -->
+<header id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-center">
+        <h1 class="hero-title">أصالة المطبخ الدمشقي</h1>
+        <p class="hero-subtitle">في فندق داما روز، أبو رمانة – حيث تلتقي الفخامة بتراث الياسمين</p>
+        <div class="hero-buttons mt-5">
+            <a href="#reservation" class="btn btn-gold btn-lg me-3">احجز طاولتك الآن</a>
+            <a href="#menu" class="btn btn-outline-light btn-lg">اكتشف القائمة</a>
+        </div>
+        <!-- Scarcity Badge -->
+        <div class="scarcity-badge mt-4">
+            <span>🔥 مقاعد محدودة اليوم – بادر بالحجز</span>
+        </div>
+    </div>
+</header>
+
+<!-- Special Offer Section (Reciprocity) -->
+<section class="offer-banner py-3">
+    <div class="container text-center">
+        <p class="mb-0">🎁 <strong>عرض حصري:</strong> مقبلات ترحيبية مجانية عند حجزك الإلكتروني الأول</p>
+    </div>
+</section>
+
+<!-- Signature Dishes (Social Proof) -->
+<section class="signature-dishes py-5">
+    <div class="container">
+        <h2 class="section-title text-center">أطباقنا التي يوصي بها ضيوفنا</h2>
+        <div class="row mt-5">
+            <div class="col-lg-4 mb-4">
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="كباب خشخاش">
+                    <div class="dish-info">
+                        <h5>كباب خشخاش</h5>
+                        <p>لحم غنم طري بتتبيلة البيت السرية، يقدم مع الرز الشامي المعتق</p>
+                        <span class="price">18,000 ل.س</span>
+                        <div class="testimonial-badge">⭐ الأكثر طلباً هذا الأسبوع</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="فتة مكدوس">
+                    <div class="dish-info">
+                        <h5>فتة مكدوس</h5>
+                        <p>باذنجان محشي بالجوز والفليفلة، يغمره اللبن البلدي والصنوبر</p>
+                        <span class="price">15,000 ل.س</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="dish-card">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="كنافة">
+                    <div class="dish-info">
+                        <h5>كنافة خشنة</h5>
+                        <p>جبنة عكاوي ذائبة، قطر ورد جوري، تقدم في طبق نحاسي</p>
+                        <span class="price">10,000 ل.س</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Luxury Menu Preview -->
+<section id="menu" class="menu-section py-5">
+    <div class="container">
+        <h2 class="section-title text-center">منيو المنشية الفاخر</h2>
+        <div class="row mt-5">
+            <div class="col-md-6 menu-col">
+                <h4 class="category-title">🥗 مقبلات باردة</h4>
+                <div class="menu-item d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5>متبل رمان</h5>
+                        <small>باذنجان مشوي، طحينة، دبس رمان، جوز</small>
+                    </div>
+                    <span class="price">5,500 ل.س</span>
+                </div>
+                <div class="menu-item d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5>لبنة بلدية مع زعتر</h5>
+                        <small>لبنة مكثفة، زيت زيتون بكر، زعتر جبلي</small>
+                    </div>
+                    <span class="price">4,000 ل.س</span>
+                </div>
+                <div class="menu-item d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5>كبة نية (على أصولها)</h5>
+                        <small>برغل ناعم، لحم هبرة، مكسرات، بهارات حلبية</small>
+                    </div>
+                    <span class="price">9,500 ل.س</span>
+                </div>
+            </div>
+            <div class="col-md-6 menu-col">
+                <h4 class="category-title">🔥 من نار الفحم</h4>
+                <div class="menu-item d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5>مشكل مشاوي الملوك</h5>
+                        <small>ريش غنم، كباب، شيش طاووق، مع صاجية خضار</small>
+                    </div>
+                    <span class="price">24,000 ل.س</span>
+                </div>
+                <div class="menu-item d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5>أوزي شامي فاخر</h5>
+                        <small>رز بسمتي مع لحم ضأن مطبوخ 12 ساعة، مكسرات محمصة</small>
+                    </div>
+                    <span class="price">27,000 ل.س</span>
+                </div>
+                <div class="menu-item d-flex justify-content-between align-items-center">
+                    <div>
+                        <h5>دجاج مسحب بالكركم</h5>
+                        <small>فيليه دجاج بلدي، تتبيلة كركم وليمون حامض</small>
+                    </div>
+                    <span class="price">15,000 ل.س</span>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-4 menu-note"><em>قائمة كاملة تفاعلية عند إطلاق الموقع، مع صور احترافية لكل طبق</em></p>
+    </div>
+</section>
+
+<!-- Reservation Section with Urgency -->
+<section id="reservation" class="reservation-section py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <h2 class="section-title text-center">احجز تجربتك الشامية</h2>
+                <p class="text-center text-muted mb-5">أيام قليلة تفصلنا عن نهاية الأسبوع – المقاعد المتبقية: <strong class="seats-left">4 طاولات فقط</strong></p>
+                <form class="booking-form" onsubmit="alert('شكراً! سيتم التواصل معك لتأكيد الحجز عند إطلاق الموقع.'); return false;">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <input type="text" class="form-control" placeholder="الاسم الكريم" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="tel" class="form-control" placeholder="رقم الهاتف" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="date" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="time" class="form-control" required>
+                        </div>
+                        <div class="col-md-4">
+                            <select class="form-select">
+                                <option>عدد الضيوف</option><option>1</option><option>2</option><option>3</option><option>4+</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <select class="form-select">
+                                <option>المناسبة</option><option>غداء عمل</option><option>عشاء عائلي</option><option>مناسبة رومانسية</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <select class="form-select">
+                                <option>تفضيلات الجلوس</option><option>قرب النافذة</option><option>ركن هادئ</option><option>جلسة عربية</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mt-4 text-center">
+                            <button type="submit" class="btn btn-gold btn-lg px-5">عيش التجربة الآن</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials (Social Proof) -->
+<section class="testimonials-section py-5 bg-cream">
+    <div class="container">
+        <h2 class="section-title text-center">ماذا يقول ضيوفنا الكرام؟</h2>
+        <div class="row mt-5">
+            <div class="col-md-4 mb-4">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"ألذ كبة نية تذوقتها في دمشق! الأجواء راقية والخدمة ممتازة. أنصح به بشدة."</p>
+                    <p class="testimonial-author">- السيدة أمينة، من بيروت</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"مكان مثالي لعشاء رومانسي. الإضاءة والموسيقى والطعم... كل شيء ينطق بالفخامة."</p>
+                    <p class="testimonial-author">- الأستاذ سامر، دمشق</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"أفضل فطور دمشقي في أبو رمانة، الفتة والمسبحة تحفة. برافو المنشية."</p>
+                    <p class="testimonial-author">- عائلة آل غزال</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About / Story Section -->
+<section id="about" class="about-section py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=700&q=80" alt="داخل مطعم المنشية" class="img-fluid rounded shadow-lg">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="section-title">قصتنا</h2>
+                <p class="lead">في قلب فندق داما روز، حيث يمتزج عبق التاريخ بنسائم الياسمين، وُلد <strong>مطعم المنشية</strong>. نستلهم وصفاتنا من أسرار البيوت الدمشقية العريقة، ونقدمها لكم في أطباق تليق بذائقتكم الرفيعة.</p>
+                <p>كل طبق يحكي حكاية، وكل زاوية تهمس باسم دمشق. مهمتنا أن نجعلكم تعيشون التجربة الشامية الأصيلة بكل حواسكم.</p>
+                <p class="fw-bold mt-4">📍 فندق داما روز – أبو رمانة | 📞 0981444344</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="luxury-footer text-center py-4">
+    <div class="container">
+        <p class="mb-1">© 2025 مطعم المنشية – جميع الحقوق محفوظة</p>
+        <p class="small text-gold">نموذج أولي تجريبي | التصميم الفعلي سيكون أكثر تفاعلية وروعة</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS for toggler -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
